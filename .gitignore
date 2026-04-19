@@ -1,0 +1,44 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+*.so
+
+# Build and packaging
+build/
+dist/
+*.egg-info/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+coverage.xml
+
+# Virtual environments
+.venv/
+venv/
+env/
+export_env/
+
+# IDE and OS files
+.idea/
+.vscode/
+.DS_Store
+Thumbs.db
+
+# Project-generated artifacts
+.tmp/
+exports/
+
+# Local model and runtime artifacts
+*.pt
+*.pth
+*.onnx
+*.engine
+*.xml
+*.bin
+*.json
+
+# Logs
+*.log

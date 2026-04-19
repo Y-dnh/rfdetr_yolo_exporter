@@ -1,0 +1,7 @@
+# Install torch and torchvision separately for your platform first.
+PyYAML
+pydantic
+scipy
+transformers
+onnx
+onnxsim
